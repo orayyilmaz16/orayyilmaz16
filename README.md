@@ -32,11 +32,7 @@
 
 <div align="center">
 
-![](https://skillicons.dev/icons?i=cs,dotnet,react,ts,nodejs,tailwind,flutter,dart,python,fastapi,php,django,electron,postgres,mysql,docker,githubactions,git,github,postman)
-
-<br>
-
-<img src="assets/claude-logo.png" alt="Claude Code" height="36"> &nbsp;&nbsp; <img src="assets/antigravity-logo.png" alt="Antigravity" height="36"> &nbsp;&nbsp; <a href="https://masqot.co"><img src="assets/masqot-logo.jpg" alt="Masqot" height="36"></a>
+![](https://skillicons.dev/icons?i=cs,dotnet,react,ts,nodejs,tailwind,flutter,dart,python,fastapi,php,django,electron,postgres,mysql,docker,githubactions,git,github,postman) <img src="assets/claude-logo.png" alt="Claude Code" height="48"> <img src="assets/antigravity-logo.png" alt="Antigravity" height="48">
 
 </div>
 
