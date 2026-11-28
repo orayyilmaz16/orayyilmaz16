@@ -34,6 +34,10 @@
 
 ![](https://skillicons.dev/icons?i=cs,dotnet,react,ts,nodejs,tailwind,flutter,dart,python,fastapi,php,django,electron,postgres,mysql,docker,githubactions,git,github,postman)
 
+<br>
+
+<img src="assets/claude-logo.png" alt="Claude Code" height="36"> &nbsp;&nbsp; <img src="assets/antigravity-logo.png" alt="Antigravity" height="36">
+
 </div>
 
 ---
