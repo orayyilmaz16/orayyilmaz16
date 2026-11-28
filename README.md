@@ -1,6 +1,8 @@
 <div align="center">
 
-# Oray Yılmaz
+<img src="https://github.com/orayyilmaz16.png" alt="Oray Yılmaz" width="130" height="130">
+
+<h1><b>Oray Yılmaz</b></h1>
 
 ### QA Tester at Masqot.co | Software Developer
 
