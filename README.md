@@ -17,7 +17,7 @@
 
 ---
 
-### 👨‍💻 Hakkımda
+<h2 align="center">👨‍💻 Hakkımda</h2>
 
 - 💻 **Backend:** **C#**, **.NET 8/9/10**, **ASP.NET Core Web API / MVC**, **EF Core** ile Clean Architecture ve SOLID prensiplerine uygun servisler; **PHP** ile web uygulamaları.
 - ⚛️ **Frontend & Mobil:** **React**, **TypeScript**, **Node.js**, **Tailwind CSS** ile modern web arayüzleri ve **Flutter / Dart** ile cross-platform mobil uygulamalar.
