@@ -38,7 +38,7 @@
 
 ---
 
-### 📌 Projeler
+<h2 align="center">📌 Projeler</h2>
 
 <!-- PROJECTS:START -->
 <div align="center">
