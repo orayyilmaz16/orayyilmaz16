@@ -5,7 +5,7 @@
 ### Software / Full-Stack Developer
 
 
-📍 Bursa, Türkiye · [<img src="assets/masqot-logo.jpg" alt="Masqot" height="22" align="absmiddle">](https://masqot.co) [Masqot.co](https://masqot.co)
+📍 Bursa, Türkiye · [Masqot.co](https://masqot.co)
 
 ### 🎯 Sağlam mimari, temiz kod ve modern teknolojilerle ölçeklenebilir çözümler geliştiriyorum. AI destekli geliştirme ve agentic araçlarla çalışıyorum.
 
