@@ -1,24 +1,36 @@
 {
-  "_aciklama": "Repo adına göre elle yazılmış açıklama ve etiketler. GitHub'daki description boşsa bu değer kullanılır. Yeni repo ekleyince buraya bir satır eklemeniz yeterli.",
+  "_aciklama": "Repo adına göre elle yazılmış açıklama ve etiketler. Açıklama, repo içeriğinden (dosya yapısı, kullanılan diller) çıkarılmıştır. Yeni repo ekleyince buraya bir satır eklemeniz yeterli.",
   "QualityStock": {
     "description": "Clean Architecture ve DDD prensipleriyle geliştirilmiş kurumsal stok ve envanter yönetim sistemi.",
     "tags": ["Clean Architecture", "DDD"]
   },
   "modern-store-react": {
-    "description": "Bileşen tabanlı mimari ve modern sepet/ürün akışlarına sahip responsive e-ticaret arayüzü.",
-    "tags": ["Tailwind CSS"]
+    "description": "Bileşen tabanlı mimari ve sepet/ürün akışlarına sahip responsive e-ticaret arayüzü.",
+    "tags": ["React", "Tailwind CSS"]
   },
   "ModernBlogFlutter": {
     "description": "Yetki yönetimi, kullanıcı etkileşimleri ve dinamik içerik akışı sunan mobil blog uygulaması.",
-    "tags": ["State Management"]
+    "tags": ["Flutter", "State Management"]
   },
   "Cramy_E-Trade": {
-    "description": "N-Tier katmanlı mimari ve Repository deseni ile kurgulanmış web tabanlı e-ticaret çözümü.",
+    "description": "N-Tier mimari ve Repository deseniyle kurgulanmış ASP.NET Core MVC e-ticaret uygulaması.",
     "tags": ["ASP.NET Core MVC", "EF Core"]
   },
+  "CleanShop-WebApplication": {
+    "description": "Application, Domain, Infrastructure ve Web katmanlarına ayrılmış Clean Architecture e-ticaret uygulaması.",
+    "tags": ["Clean Architecture", "ASP.NET Core"]
+  },
+  "CourseProjectFiles": {
+    "description": "ASP.NET Core, MVC, PHP ve Django ile hazırlanmış eğitim proje dosyaları.",
+    "tags": ["ASP.NET Core", "PHP", "Django"]
+  },
+  "Flutter-Ecommerce-MockData": {
+    "description": "Flutter e-ticaret arayüzleri için mock veri ile hazırlanmış örnek proje.",
+    "tags": ["Flutter", "Mock Data"]
+  },
   "NovaCode-Studio": {
-    "description": "Geliştirilmekte olan TypeScript projesi.",
-    "tags": []
+    "description": "Electron ve web'de çalışan, yapay zekâ destekli VS Code benzeri kod editörü.",
+    "tags": ["Electron", "Monaco Editor", "Docker"]
   },
   "FastApi-RestApi-Py": {
     "description": "FastAPI ile geliştirilmiş REST API çalışması.",
@@ -29,11 +41,11 @@
     "tags": []
   },
   "MiniWebProjects": {
-    "description": "Küçük web projeleri koleksiyonu.",
-    "tags": []
+    "description": "JavaScript, Python ve TypeScript ile yazılmış küçük web projeleri koleksiyonu.",
+    "tags": ["JavaScript", "Python", "TypeScript"]
   },
   "MiniMobileProjects": {
-    "description": "Küçük mobil uygulama denemeleri.",
-    "tags": []
+    "description": "Flutter ile yazılmış küçük mobil uygulama denemeleri ve state management örnekleri.",
+    "tags": ["Flutter", "State Management"]
   }
 }
