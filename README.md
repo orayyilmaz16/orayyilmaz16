@@ -28,7 +28,7 @@
 
 ---
 
-### 🛠️ Teknolojiler & Beceriler
+<h2 align="center">🛠️ Teknolojiler & Beceriler</h2>
 
 <div align="center">
 
