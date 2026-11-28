@@ -5,7 +5,7 @@
 ### QA Tester at Masqot.co | Software Developer
 
 
-📍 Bursa, Türkiye · [Masqot.co](https://masqot.co)
+📍 Bursa, Türkiye · [Masqot.co](https://masqot.co) <img src="assets/masqot-logo.jpg" alt="Masqot logo" height="22" align="absmiddle">
 
 ### 🎯 Sağlam mimari, temiz kod ve modern teknolojilerle ölçeklenebilir çözümler geliştiriyorum. AI destekli geliştirme ve agentic araçlarla çalışıyorum.
 
