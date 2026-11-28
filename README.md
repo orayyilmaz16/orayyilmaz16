@@ -2,7 +2,7 @@
 
 <img src="https://github.com/orayyilmaz16.png" alt="Oray Yılmaz" width="130" height="130">
 
-<h1><b>Oray Yılmaz</b></h1>
+<img src="assets/name-banner.svg" alt="Oray Yılmaz" width="420">
 
 ### QA Tester at Masqot.co | Software Developer
 
