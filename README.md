@@ -2,7 +2,7 @@
 
 # Oray Yılmaz
 
-### Software / Full-Stack Developer
+### QA Tester at Masqot.co | Software Developer
 
 
 📍 Bursa, Türkiye · [Masqot.co](https://masqot.co)
