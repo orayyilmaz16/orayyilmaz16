@@ -36,7 +36,7 @@
 
 <br>
 
-<img src="assets/claude-logo.png" alt="Claude Code" height="36"> &nbsp;&nbsp; <img src="assets/antigravity-logo.png" alt="Antigravity" height="36">
+<img src="assets/claude-logo.png" alt="Claude Code" height="36"> &nbsp;&nbsp; <img src="assets/antigravity-logo.png" alt="Antigravity" height="36"> &nbsp;&nbsp; <a href="https://masqot.co"><img src="assets/masqot-logo.jpg" alt="Masqot" height="36"></a>
 
 </div>
 
