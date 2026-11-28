@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://github.com/orayyilmaz16.png" alt="Oray Yılmaz" width="130" height="130" align="middle"> &nbsp;&nbsp; <img src="assets/name-banner.svg" alt="Oray Yılmaz" width="380" align="middle">
+<img src="https://github.com/orayyilmaz16.png" alt="Oray Yılmaz" width="130" height="130"><br>
+<img src="assets/name-banner.svg" alt="Oray Yılmaz" width="380">
 
 ### QA Tester at Masqot.co | Software Developer
 
