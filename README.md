@@ -19,7 +19,7 @@
 
 ### 👨‍💻 Hakkımda
 
-- 💻 **Backend:** **C#**, **.NET 8/9/10**, **ASP.NET Core Web API / MVC**, **EF Core** ile Clean Architecture ve SOLID prensiplerine uygun servisler.
+- 💻 **Backend:** **C#**, **.NET 8/9/10**, **ASP.NET Core Web API / MVC**, **EF Core** ile Clean Architecture ve SOLID prensiplerine uygun servisler; **PHP** ile web uygulamaları.
 - ⚛️ **Frontend & Mobil:** **React**, **TypeScript**, **Node.js**, **Tailwind CSS** ile modern web arayüzleri ve **Flutter / Dart** ile cross-platform mobil uygulamalar.
 - 🐍 **Python:** **FastAPI** ile REST API geliştirme ve veri odaklı projeler.
 - 🔄 **CI/CD & DevOps:** **GitHub Actions** ile otomatik build/test pipeline'ları, **Dependabot**, **Docker** ve **Docker Compose** ile konteynerleştirme.
@@ -50,18 +50,18 @@
 |:--|:--|:--|--:|
 | [**MiniWebProjects**](https://github.com/orayyilmaz16/MiniWebProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniWebProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Küçük web projeleri koleksiyonu. | `HTML` | 9890 KB |
 | [**MiniMobileProjects**](https://github.com/orayyilmaz16/MiniMobileProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniMobileProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Küçük mobil uygulama denemeleri. | `Dart` | 1577 KB |
-| [**NovaCode-Studio**](https://github.com/orayyilmaz16/NovaCode-Studio) ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Geliştirilmekte olan TypeScript projesi. | `TypeScript` | 7625 KB |
+| [**NovaCode-Studio**](https://github.com/orayyilmaz16/NovaCode-Studio) ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Geliştirilmekte olan TypeScript projesi. | `TypeScript` | 7903 KB |
 
 #### 🧪 Diğer Projeler
 <sub>Kod boyutuna göre ilk 5 proje</sub>
 
 | Proje | Açıklama | Teknoloji | Boyut |
 |:--|:--|:--|--:|
-| [**Node.js**](https://github.com/orayyilmaz16/Node.js) ![stars](https://img.shields.io/github/stars/orayyilmaz16/Node.js?style=flat-square&label=%E2%AD%90&color=yellow) | _Açıklama eklenmedi_ | `JavaScript` | 7668 KB |
 | [**ModernBlogFlutter**](https://github.com/orayyilmaz16/ModernBlogFlutter) ![stars](https://img.shields.io/github/stars/orayyilmaz16/ModernBlogFlutter?style=flat-square&label=%E2%AD%90&color=yellow) | Yetki yönetimi, kullanıcı etkileşimleri ve dinamik içerik akışı sunan mobil blog uygulaması. | `Dart` `State Management` | 6939 KB |
 | [**CourseProjectFiles**](https://github.com/orayyilmaz16/CourseProjectFiles) ![stars](https://img.shields.io/github/stars/orayyilmaz16/CourseProjectFiles?style=flat-square&label=%E2%AD%90&color=yellow) | _Açıklama eklenmedi_ | `PHP` | 3643 KB |
 | [**Cramy_E-Trade**](https://github.com/orayyilmaz16/Cramy_E-Trade) ![stars](https://img.shields.io/github/stars/orayyilmaz16/Cramy_E-Trade?style=flat-square&label=%E2%AD%90&color=yellow) | N-Tier katmanlı mimari ve Repository deseni ile kurgulanmış web tabanlı e-ticaret çözümü. | `HTML` `ASP.NET Core MVC` `EF Core` | 1406 KB |
 | [**Flutter-Ecommerce-MockData**](https://github.com/orayyilmaz16/Flutter-Ecommerce-MockData) ![stars](https://img.shields.io/github/stars/orayyilmaz16/Flutter-Ecommerce-MockData?style=flat-square&label=%E2%AD%90&color=yellow) | _Açıklama eklenmedi_ | `Dart` | 1358 KB |
+| [**CleanShop-WebApplication**](https://github.com/orayyilmaz16/CleanShop-WebApplication) ![stars](https://img.shields.io/github/stars/orayyilmaz16/CleanShop-WebApplication?style=flat-square&label=%E2%AD%90&color=yellow) | _Açıklama eklenmedi_ | `HTML` | 1084 KB |
 
 👉 *Tüm projeler: [GitHub Repositories](https://github.com/orayyilmaz16?tab=repositories)*
 
