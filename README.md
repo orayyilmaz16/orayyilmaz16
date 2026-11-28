@@ -24,7 +24,7 @@
 - 🐍 **Python:** **FastAPI** ile REST API geliştirme ve veri odaklı projeler.
 - 🔄 **CI/CD & DevOps:** **GitHub Actions** ile otomatik build/test pipeline'ları, **Dependabot**, **Docker** ve **Docker Compose** ile konteynerleştirme.
 - 🗄️ **Veritabanı & Araçlar:** MSSQL, PostgreSQL, MySQL; Git, GitHub, Postman.
-- 🤖 **Yapay Zeka:** LLM'ler, AI kodlama araçları ve agentic iş akışları.
+- 🤖 **Yapay Zeka & AI Araçları:** **Claude Code**, **Antigravity** ve diğer AI kodlama araçlarıyla AI destekli geliştirme; LLM'ler ve agentic iş akışları.
 
 ---
 
