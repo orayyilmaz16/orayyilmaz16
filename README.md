@@ -51,7 +51,7 @@
 |:--|:--|:--|--:|
 | [**MiniWebProjects**](https://github.com/orayyilmaz16/MiniWebProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniWebProjects?style=flat-square&label=%E2%AD%90&color=yellow) | JavaScript, Python ve TypeScript ile yazılmış küçük web projeleri koleksiyonu. | `HTML` `JavaScript` `Python` `TypeScript` | 9890 KB |
 | [**MiniMobileProjects**](https://github.com/orayyilmaz16/MiniMobileProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniMobileProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Flutter ile yazılmış küçük mobil uygulama denemeleri ve state management örnekleri. | `Dart` `Flutter` `State Management` | 1577 KB |
-| [**NovaCode-Studio**](https://github.com/orayyilmaz16/NovaCode-Studio) ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Electron ve web'de çalışan, yapay zekâ destekli VS Code benzeri kod editörü. | `TypeScript` `Electron` `Monaco Editor` `Docker` | 7903 KB |
+| [**NovaCode-Studio**](https://github.com/orayyilmaz16/NovaCode-Studio) ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Electron ve web'de çalışan, yapay zekâ destekli VS Code benzeri kod editörü. | `TypeScript` `Electron` `Monaco Editor` `Docker` | 7074 KB |
 
 #### 🧪 Diğer Projeler
 <sub>Kod boyutuna göre ilk 5 proje</sub>
