@@ -102,6 +102,16 @@ if (bio && bioPattern.test(next)) {
   next = next.replace(bioPattern, () => `<!-- BIO:START -->\n### ${bio}\n<!-- BIO:END -->`);
 }
 
+// Kısa tanıtım ve Hakkımda: scripts/profile.json (LinkedIn'e göre elle güncellenen tek kaynak)
+const PROFILE = JSON.parse(await readFile(path.join(path.dirname(fileURLToPath(import.meta.url)), "profile.json"), "utf8"));
+function fillBlock(text, name, body) {
+  const re = new RegExp(`<!-- ${name}:START -->[\\s\\S]*?<!-- ${name}:END -->`);
+  if (!re.test(text)) throw new Error(`README.md içinde ${name} işaretçileri bulunamadı.`);
+  return text.replace(re, () => `<!-- ${name}:START -->\n${body}\n<!-- ${name}:END -->`);
+}
+next = fillBlock(next, "INTRO", `### 🎯 ${PROFILE.tanitim}`);
+next = fillBlock(next, "ABOUT", PROFILE.hakkimda.map((h) => `- ${h.emoji} **${h.baslik}:** ${h.metin}`).join("\n"));
+
 if (next === current) {
   console.log("README projeleri zaten güncel.");
 } else {

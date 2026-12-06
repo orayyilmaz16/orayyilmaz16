@@ -1,0 +1,36 @@
+{
+  "_aciklama": "README'deki kısa tanıtım ve Hakkımda bölümünün tek kaynağı. LinkedIn profili değişince bu dosya güncellenir; README betikle üretilir. Başlık (bio) GitHub'dan çekilir.",
+  "tanitim": "Sağlam mimari, temiz kod ve modern teknolojilerle ölçeklenebilir çözümler geliştiriyorum. AI destekli geliştirme ve agentic araçlarla çalışıyorum.",
+  "hakkimda": [
+    {
+      "emoji": "💻",
+      "baslik": "Backend",
+      "metin": "**C#**, **.NET 8/9/10**, **ASP.NET Core Web API / MVC**, **EF Core** ile Clean Architecture ve SOLID prensiplerine uygun servisler; **PHP** ile web uygulamaları."
+    },
+    {
+      "emoji": "⚛️",
+      "baslik": "Frontend & Mobil",
+      "metin": "**React**, **TypeScript**, **Node.js**, **Tailwind CSS** ile modern web arayüzleri ve **Flutter / Dart** ile cross-platform mobil uygulamalar."
+    },
+    {
+      "emoji": "🐍",
+      "baslik": "Python",
+      "metin": "**FastAPI** ile REST API geliştirme ve veri odaklı projeler."
+    },
+    {
+      "emoji": "🔄",
+      "baslik": "CI/CD & DevOps",
+      "metin": "**GitHub Actions** ile otomatik build/test pipeline'ları, **Dependabot**, **Docker** ve **Docker Compose** ile konteynerleştirme."
+    },
+    {
+      "emoji": "🗄️",
+      "baslik": "Veritabanı & Araçlar",
+      "metin": "MSSQL, PostgreSQL, MySQL; Git, GitHub, Postman."
+    },
+    {
+      "emoji": "🤖",
+      "baslik": "Yapay Zeka & AI Araçları",
+      "metin": "**Claude Code**, **Antigravity** ve diğer AI kodlama araçlarıyla AI destekli geliştirme; LLM'ler ve agentic iş akışları."
+    }
+  ]
+}
