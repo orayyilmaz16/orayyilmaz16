@@ -49,22 +49,22 @@
 #### ⭐ Öne Çıkan Projeler
 <sub>Yıldız alan public repolar · yıldıza göre sıralı</sub>
 
-| Proje | Açıklama | Teknoloji |
-|:--|:--|:--|
-| [**NovaCode-Studio**](https://github.com/orayyilmaz16/NovaCode-Studio) ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Yapay zekâ destekli masaüstü ve web kod editörü: Monaco, entegre terminal, Git/GitHub, MCP ve gerçek zamanlı ortak çalışma. Electron + React + TypeScript. | `TypeScript` `Electron` `Monaco Editor` `Docker` `ai-assistant` `auto-update` |
-| [**MiniWebProjects**](https://github.com/orayyilmaz16/MiniWebProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniWebProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Web Projects & Application | `HTML` `JavaScript` `Python` `TypeScript` |
-| [**MiniMobileProjects**](https://github.com/orayyilmaz16/MiniMobileProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniMobileProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Mobile Projects & Applications | `Dart` `Flutter` `State Management` |
+| Proje | Yıldız | Açıklama | Teknoloji |
+|:-:|:-:|:-:|:-:|
+| [**NovaCode-Studio**](https://github.com/orayyilmaz16/NovaCode-Studio) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Yapay zekâ destekli masaüstü ve web kod editörü: Monaco, entegre terminal, Git/GitHub, MCP ve gerçek zamanlı ortak çalışma. Electron + React + TypeScript. | `TypeScript` `Electron` `Monaco Editor` `Docker` `ai-assistant` `auto-update` |
+| [**MiniWebProjects**](https://github.com/orayyilmaz16/MiniWebProjects) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniWebProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Web Projects & Application | `HTML` `JavaScript` `Python` `TypeScript` |
+| [**MiniMobileProjects**](https://github.com/orayyilmaz16/MiniMobileProjects) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniMobileProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Mobile Projects & Applications | `Dart` `Flutter` `State Management` |
 
 #### 🧪 Diğer Projeler
 <sub>Kod boyutuna göre ilk 5 proje</sub>
 
-| Proje | Açıklama | Teknoloji |
-|:--|:--|:--|
-| [**ModernBlogFlutter**](https://github.com/orayyilmaz16/ModernBlogFlutter) ![stars](https://img.shields.io/github/stars/orayyilmaz16/ModernBlogFlutter?style=flat-square&label=%E2%AD%90&color=yellow) | Yetki yönetimi, kullanıcı etkileşimleri ve dinamik içerik akışı sunan mobil blog uygulaması. | `Dart` `Flutter` `State Management` |
-| [**CourseProjectFiles**](https://github.com/orayyilmaz16/CourseProjectFiles) ![stars](https://img.shields.io/github/stars/orayyilmaz16/CourseProjectFiles?style=flat-square&label=%E2%AD%90&color=yellow) | ASP.NET Core, MVC, PHP ve Django ile hazırlanmış eğitim proje dosyaları. | `PHP` `ASP.NET Core` `PHP` `Django` |
-| [**Cramy_E-Trade**](https://github.com/orayyilmaz16/Cramy_E-Trade) ![stars](https://img.shields.io/github/stars/orayyilmaz16/Cramy_E-Trade?style=flat-square&label=%E2%AD%90&color=yellow) | N-Tier mimari ve Repository deseniyle kurgulanmış ASP.NET Core MVC e-ticaret uygulaması. | `HTML` `ASP.NET Core MVC` `EF Core` |
-| [**Flutter-Ecommerce-MockData**](https://github.com/orayyilmaz16/Flutter-Ecommerce-MockData) ![stars](https://img.shields.io/github/stars/orayyilmaz16/Flutter-Ecommerce-MockData?style=flat-square&label=%E2%AD%90&color=yellow) | Flutter e-ticaret arayüzleri için mock veri ile hazırlanmış örnek proje. | `Dart` `Flutter` `Mock Data` |
-| [**CleanShop-WebApplication**](https://github.com/orayyilmaz16/CleanShop-WebApplication) ![stars](https://img.shields.io/github/stars/orayyilmaz16/CleanShop-WebApplication?style=flat-square&label=%E2%AD%90&color=yellow) | Application, Domain, Infrastructure ve Web katmanlarına ayrılmış Clean Architecture e-ticaret uygulaması. | `HTML` `Clean Architecture` `ASP.NET Core` |
+| Proje | Yıldız | Açıklama | Teknoloji |
+|:-:|:-:|:-:|:-:|
+| [**ModernBlogFlutter**](https://github.com/orayyilmaz16/ModernBlogFlutter) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/ModernBlogFlutter?style=flat-square&label=%E2%AD%90&color=yellow) | Yetki yönetimi, kullanıcı etkileşimleri ve dinamik içerik akışı sunan mobil blog uygulaması. | `Dart` `Flutter` `State Management` |
+| [**CourseProjectFiles**](https://github.com/orayyilmaz16/CourseProjectFiles) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/CourseProjectFiles?style=flat-square&label=%E2%AD%90&color=yellow) | ASP.NET Core, MVC, PHP ve Django ile hazırlanmış eğitim proje dosyaları. | `PHP` `ASP.NET Core` `PHP` `Django` |
+| [**Cramy_E-Trade**](https://github.com/orayyilmaz16/Cramy_E-Trade) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/Cramy_E-Trade?style=flat-square&label=%E2%AD%90&color=yellow) | N-Tier mimari ve Repository deseniyle kurgulanmış ASP.NET Core MVC e-ticaret uygulaması. | `HTML` `ASP.NET Core MVC` `EF Core` |
+| [**Flutter-Ecommerce-MockData**](https://github.com/orayyilmaz16/Flutter-Ecommerce-MockData) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/Flutter-Ecommerce-MockData?style=flat-square&label=%E2%AD%90&color=yellow) | Flutter e-ticaret arayüzleri için mock veri ile hazırlanmış örnek proje. | `Dart` `Flutter` `Mock Data` |
+| [**CleanShop-WebApplication**](https://github.com/orayyilmaz16/CleanShop-WebApplication) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/CleanShop-WebApplication?style=flat-square&label=%E2%AD%90&color=yellow) | Application, Domain, Infrastructure ve Web katmanlarına ayrılmış Clean Architecture e-ticaret uygulaması. | `HTML` `Clean Architecture` `ASP.NET Core` |
 
 👉 *Tüm projeler: [GitHub Repositories](https://github.com/orayyilmaz16?tab=repositories)*
 

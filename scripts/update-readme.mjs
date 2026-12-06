@@ -51,11 +51,11 @@ function descCell(r) {
 
 function row(r) {
   const star = `![stars](https://img.shields.io/github/stars/${USER}/${r.name}?style=flat-square&label=%E2%AD%90&color=yellow)`;
-  return `| [**${titleOf(r)}**](${r.html_url}) ${star} | ${descCell(r)} | ${techCell(r)} |`;
+  return `| [**${titleOf(r)}**](${r.html_url}) | ${star} | ${descCell(r)} | ${techCell(r)} |`;
 }
 
 function table(rows) {
-  const head = "| Proje | Açıklama | Teknoloji |\n|:--|:--|:--|";
+  const head = "| Proje | Yıldız | Açıklama | Teknoloji |\n|:-:|:-:|:-:|:-:|";
   return rows.length ? `${head}\n${rows.map(row).join("\n")}` : "_Henüz gösterilecek proje yok._";
 }
 
