@@ -4,7 +4,7 @@
 <img src="assets/name-banner.svg" alt="Oray Yılmaz" width="380">
 
 <!-- BIO:START -->
-### QA Tester at Masqot.co | Software Developer
+### QA Tester at Masqot.co | Software/Al-Assisted Developer
 <!-- BIO:END -->
 
 

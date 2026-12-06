@@ -94,7 +94,16 @@ const block = [
 const current = await readFile(README, "utf8");
 const pattern = new RegExp(`${START}[\\s\\S]*?${END}`);
 if (!pattern.test(current)) throw new Error(`README.md içinde ${START} / ${END} işaretçileri bulunamadı.`);
-const next = current.replace(pattern, block);
+let next = current.replace(pattern, () => block);
+
+// Başlık: GitHub profil bio'su (bio boşsa mevcut başlık korunur)
+const userRes = await fetch(`https://api.github.com/users/${USER}`, { headers });
+if (!userRes.ok) throw new Error(`GitHub API ${userRes.status}: ${await userRes.text()}`);
+const bio = ((await userRes.json()).bio ?? "").replace(/\s+/g, " ").trim();
+const bioPattern = /<!-- BIO:START -->[\s\S]*?<!-- BIO:END -->/;
+if (bio && bioPattern.test(next)) {
+  next = next.replace(bioPattern, () => `<!-- BIO:START -->\n### ${bio}\n<!-- BIO:END -->`);
+}
 
 if (next === current) {
   console.log("README projeleri zaten güncel.");
