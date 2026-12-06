@@ -3,7 +3,9 @@
 <img src="https://github.com/orayyilmaz16.png" alt="Oray Yılmaz" width="130" height="130"><br>
 <img src="assets/name-banner.svg" alt="Oray Yılmaz" width="380">
 
+<!-- BIO:START -->
 ### QA Tester at Masqot.co | Software Developer
+<!-- BIO:END -->
 
 
 📍 Bursa, Türkiye · [Masqot.co](https://masqot.co) <img src="assets/masqot-logo.jpg" alt="Masqot logo" height="22" align="absmiddle">
