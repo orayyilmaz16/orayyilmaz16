@@ -59,17 +59,6 @@
 | [**MiniWebProjects**](https://github.com/orayyilmaz16/MiniWebProjects) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniWebProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Web Projects & Application | `HTML` `JavaScript` `Python` `TypeScript` |
 | [**MiniMobileProjects**](https://github.com/orayyilmaz16/MiniMobileProjects) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniMobileProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Mobile Projects & Applications | `Dart` `Flutter` `State Management` |
 
-#### 🧪 Diğer Projeler
-<sub>Kod boyutuna göre ilk 5 proje</sub>
-
-| Proje | Yıldız | Açıklama | Teknoloji |
-|:-:|:-:|:-:|:-:|
-| [**ModernBlogFlutter**](https://github.com/orayyilmaz16/ModernBlogFlutter) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/ModernBlogFlutter?style=flat-square&label=%E2%AD%90&color=yellow) | Yetki yönetimi, kullanıcı etkileşimleri ve dinamik içerik akışı sunan mobil blog uygulaması. | `Dart` `Flutter` `State Management` |
-| [**CourseProjectFiles**](https://github.com/orayyilmaz16/CourseProjectFiles) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/CourseProjectFiles?style=flat-square&label=%E2%AD%90&color=yellow) | ASP.NET Core, MVC, PHP ve Django ile hazırlanmış eğitim proje dosyaları. | `PHP` `ASP.NET Core` `PHP` `Django` |
-| [**Cramy_E-Trade**](https://github.com/orayyilmaz16/Cramy_E-Trade) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/Cramy_E-Trade?style=flat-square&label=%E2%AD%90&color=yellow) | N-Tier mimari ve Repository deseniyle kurgulanmış ASP.NET Core MVC e-ticaret uygulaması. | `HTML` `ASP.NET Core MVC` `EF Core` |
-| [**Flutter-Ecommerce-MockData**](https://github.com/orayyilmaz16/Flutter-Ecommerce-MockData) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/Flutter-Ecommerce-MockData?style=flat-square&label=%E2%AD%90&color=yellow) | Flutter e-ticaret arayüzleri için mock veri ile hazırlanmış örnek proje. | `Dart` `Flutter` `Mock Data` |
-| [**CleanShop-WebApplication**](https://github.com/orayyilmaz16/CleanShop-WebApplication) | ![stars](https://img.shields.io/github/stars/orayyilmaz16/CleanShop-WebApplication?style=flat-square&label=%E2%AD%90&color=yellow) | Application, Domain, Infrastructure ve Web katmanlarına ayrılmış Clean Architecture e-ticaret uygulaması. | `HTML` `Clean Architecture` `ASP.NET Core` |
-
 👉 *Tüm projeler: [GitHub Repositories](https://github.com/orayyilmaz16?tab=repositories)*
 
 </div>

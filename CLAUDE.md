@@ -4,7 +4,7 @@ Bu repo, GitHub profil README'si (`README.md`) için kullanılıyor.
 
 ## Proje tabloları
 - Öne çıkan ve diğer proje tabloları elle düzenlenmez. `README.md` içindeki `<!-- PROJECTS:START -->` ile `<!-- PROJECTS:END -->` arası `scripts/update-readme.mjs` tarafından üretilir.
-- Kurallar: **Öne Çıkan** = yıldızı olan public, fork olmayan repolar (yıldıza göre). **Diğer Projeler** = yıldızsız repolardan kod boyutuna (`size`) göre ilk 5.
+- Kurallar: **Öne Çıkan** = yıldızı olan public, fork olmayan repolar (yıldıza göre). "Diğer Projeler" bölümü kaldırıldı; yalnızca Öne Çıkan gösterilir.
 - Repo açıklaması ve etiketleri için `scripts/project-meta.json` kullanılır. Yeni repo için açıklama eklemek istenirse bu dosyaya bir kayıt eklenir; açıklama uydurulmaz.
 - Tabloyu değiştirmek için betiği değiştirin, sonra `node scripts/update-readme.mjs` çalıştırın.
 

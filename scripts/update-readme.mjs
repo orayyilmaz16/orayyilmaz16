@@ -1,6 +1,5 @@
 // README proje tablolarını GitHub verisinden üretir.
 // - Öne Çıkan: yıldızı olan public, fork olmayan repolar (yıldıza göre sıralı)
-// - Diğer Projeler: yıldızı olmayan repolardan kod boyutuna göre ilk 5 (büyükten küçüğe)
 // Çıktı README.md içindeki <!-- PROJECTS:START --> ... <!-- PROJECTS:END --> arasına yazılır.
 
 import { readFile, writeFile } from "node:fs/promises";
@@ -8,7 +7,6 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const USER = "orayyilmaz16";
-const OTHERS_LIMIT = 5;
 const README = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "README.md");
 const START = "<!-- PROJECTS:START -->";
 const END = "<!-- PROJECTS:END -->";
@@ -63,10 +61,6 @@ const repos = await fetchRepos();
 const starred = repos
   .filter((r) => r.stargazers_count > 0)
   .sort((a, b) => b.stargazers_count - a.stargazers_count || b.size - a.size);
-const others = repos
-  .filter((r) => r.stargazers_count === 0)
-  .sort((a, b) => b.size - a.size)
-  .slice(0, OTHERS_LIMIT);
 
 const block = [
   START,
@@ -76,11 +70,6 @@ const block = [
   `<sub>Yıldız alan public repolar · yıldıza göre sıralı</sub>`,
   ``,
   table(starred),
-  ``,
-  `#### 🧪 Diğer Projeler`,
-  `<sub>Kod boyutuna göre ilk ${OTHERS_LIMIT} proje</sub>`,
-  ``,
-  table(others),
   ``,
   `👉 *Tüm projeler: [GitHub Repositories](https://github.com/${USER}?tab=repositories)*`,
   ``,
@@ -116,5 +105,5 @@ if (next === current) {
   console.log("README projeleri zaten güncel.");
 } else {
   await writeFile(README, next, "utf8");
-  console.log(`README güncellendi: ${starred.length} öne çıkan, ${others.length} diğer proje.`);
+  console.log(`README güncellendi: ${starred.length} öne çıkan proje.`);
 }
