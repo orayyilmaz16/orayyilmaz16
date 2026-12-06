@@ -11,7 +11,7 @@
 📍 Bursa, Türkiye · [Masqot.co](https://masqot.co) <img src="assets/masqot-logo.jpg" alt="Masqot logo" height="22" align="absmiddle">
 
 <!-- INTRO:START -->
-### 🎯 Sağlam mimari, temiz kod ve modern teknolojilerle ölçeklenebilir çözümler geliştiriyorum. AI destekli geliştirme ve agentic araçlarla çalışıyorum.
+### 🎯 Temiz mimari ve modern teknolojilerle ölçeklenebilir çözümler geliştiriyorum; AI destekli geliştirme ve agentic araçlarla çalışıyorum.
 <!-- INTRO:END -->
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oray%20Yılmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orayyilmaz16/)
