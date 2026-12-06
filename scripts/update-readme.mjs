@@ -41,10 +41,7 @@ function techCell(r) {
 }
 
 function titleOf(r) {
-  const d = esc(r.description);
-  if (!d) return esc(r.name);
-  const short = d.split(/\s[-–—]\s|:\s|\.\s|\.$/)[0].trim();
-  return short.length > 60 ? `${short.slice(0, 57)}…` : short;
+  return esc(r.name);
 }
 
 function descCell(r) {

@@ -51,9 +51,9 @@
 
 | Proje | Açıklama | Teknoloji |
 |:--|:--|:--|
-| [**Yapay zekâ destekli masaüstü ve web kod editörü**](https://github.com/orayyilmaz16/NovaCode-Studio) ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Yapay zekâ destekli masaüstü ve web kod editörü: Monaco, entegre terminal, Git/GitHub, MCP ve gerçek zamanlı ortak çalışma. Electron + React + TypeScript. | `TypeScript` `Electron` `Monaco Editor` `Docker` `ai-assistant` `auto-update` |
-| [**Mini Web Projects & Application**](https://github.com/orayyilmaz16/MiniWebProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniWebProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Web Projects & Application | `HTML` `JavaScript` `Python` `TypeScript` |
-| [**Mini Mobile Projects & Applications**](https://github.com/orayyilmaz16/MiniMobileProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniMobileProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Mobile Projects & Applications | `Dart` `Flutter` `State Management` |
+| [**NovaCode-Studio**](https://github.com/orayyilmaz16/NovaCode-Studio) ![stars](https://img.shields.io/github/stars/orayyilmaz16/NovaCode-Studio?style=flat-square&label=%E2%AD%90&color=yellow) | Yapay zekâ destekli masaüstü ve web kod editörü: Monaco, entegre terminal, Git/GitHub, MCP ve gerçek zamanlı ortak çalışma. Electron + React + TypeScript. | `TypeScript` `Electron` `Monaco Editor` `Docker` `ai-assistant` `auto-update` |
+| [**MiniWebProjects**](https://github.com/orayyilmaz16/MiniWebProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniWebProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Web Projects & Application | `HTML` `JavaScript` `Python` `TypeScript` |
+| [**MiniMobileProjects**](https://github.com/orayyilmaz16/MiniMobileProjects) ![stars](https://img.shields.io/github/stars/orayyilmaz16/MiniMobileProjects?style=flat-square&label=%E2%AD%90&color=yellow) | Mini Mobile Projects & Applications | `Dart` `Flutter` `State Management` |
 
 #### 🧪 Diğer Projeler
 <sub>Kod boyutuna göre ilk 5 proje</sub>
