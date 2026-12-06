@@ -10,7 +10,9 @@
 
 📍 Bursa, Türkiye · [Masqot.co](https://masqot.co) <img src="assets/masqot-logo.jpg" alt="Masqot logo" height="22" align="absmiddle">
 
+<!-- INTRO:START -->
 ### 🎯 Sağlam mimari, temiz kod ve modern teknolojilerle ölçeklenebilir çözümler geliştiriyorum. AI destekli geliştirme ve agentic araçlarla çalışıyorum.
+<!-- INTRO:END -->
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oray%20Yılmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orayyilmaz16/)
 [![GitHub](https://img.shields.io/badge/GitHub-orayyilmaz16-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/orayyilmaz16)
@@ -22,12 +24,14 @@
 
 <h2 align="center">👨‍💻 Hakkımda</h2>
 
+<!-- ABOUT:START -->
 - 💻 **Backend:** **C#**, **.NET 8/9/10**, **ASP.NET Core Web API / MVC**, **EF Core** ile Clean Architecture ve SOLID prensiplerine uygun servisler; **PHP** ile web uygulamaları.
 - ⚛️ **Frontend & Mobil:** **React**, **TypeScript**, **Node.js**, **Tailwind CSS** ile modern web arayüzleri ve **Flutter / Dart** ile cross-platform mobil uygulamalar.
 - 🐍 **Python:** **FastAPI** ile REST API geliştirme ve veri odaklı projeler.
 - 🔄 **CI/CD & DevOps:** **GitHub Actions** ile otomatik build/test pipeline'ları, **Dependabot**, **Docker** ve **Docker Compose** ile konteynerleştirme.
 - 🗄️ **Veritabanı & Araçlar:** MSSQL, PostgreSQL, MySQL; Git, GitHub, Postman.
 - 🤖 **Yapay Zeka & AI Araçları:** **Claude Code**, **Antigravity** ve diğer AI kodlama araçlarıyla AI destekli geliştirme; LLM'ler ve agentic iş akışları.
+<!-- ABOUT:END -->
 
 ---
 
