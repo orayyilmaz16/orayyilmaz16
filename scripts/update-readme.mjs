@@ -40,19 +40,25 @@ function techCell(r) {
   return parts.join(" ") || "—";
 }
 
+function titleOf(r) {
+  const d = esc(r.description);
+  if (!d) return esc(r.name);
+  const short = d.split(/\s[-–—]\s|:\s|\.\s|\.$/)[0].trim();
+  return short.length > 60 ? `${short.slice(0, 57)}…` : short;
+}
+
 function descCell(r) {
-  const d = esc(META[r.name]?.description || r.description);
+  const d = esc(r.description || META[r.name]?.description);
   return d || "_Açıklama eklenmedi_";
 }
 
 function row(r) {
   const star = `![stars](https://img.shields.io/github/stars/${USER}/${r.name}?style=flat-square&label=%E2%AD%90&color=yellow)`;
-  const kb = r.size ? `${r.size} KB` : "—";
-  return `| [**${esc(r.name)}**](${r.html_url}) ${star} | ${descCell(r)} | ${techCell(r)} | ${kb} |`;
+  return `| [**${titleOf(r)}**](${r.html_url}) ${star} | ${descCell(r)} | ${techCell(r)} |`;
 }
 
 function table(rows) {
-  const head = "| Proje | Açıklama | Teknoloji | Boyut |\n|:--|:--|:--|--:|";
+  const head = "| Proje | Açıklama | Teknoloji |\n|:--|:--|:--|";
   return rows.length ? `${head}\n${rows.map(row).join("\n")}` : "_Henüz gösterilecek proje yok._";
 }
 
